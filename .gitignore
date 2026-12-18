@@ -1,0 +1,10 @@
+*.csv
+*.sqlite*
+*.zip
+*.log
+.env*
+node_modules/
+.DS_Store
+private/
+recordings/
+runs/
