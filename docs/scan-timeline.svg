@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 164" width="1200" height="164" font-family="Arial, Helvetica, sans-serif" text-anchor="middle" role="img" aria-labelledby="caption">
+  <title id="caption">Fingertip demo. Settle for 5 seconds, keep 10 seconds, skip a 5-second slip, then keep 10 more seconds.</title>
+  <rect width="1200" height="164" rx="22" fill="#101b30"/>
+  <rect x="40" y="24" width="178" height="74" rx="13" fill="#cedcff"/>
+  <rect x="226" y="24" width="366" height="74" rx="13" fill="#6ee7cd"/>
+  <rect x="600" y="24" width="178" height="74" rx="13" fill="#ffce83"/>
+  <rect x="786" y="24" width="374" height="74" rx="13" fill="#6ee7cd"/>
+  <g fill="#101b30" font-size="30" font-weight="bold">
+    <text x="129" y="72">Settle</text>
+    <text x="409" y="72">Keep 10 s</text>
+    <text x="689" y="72">Skip 5 s</text>
+    <text x="973" y="72">Keep 10 s</text>
+  </g>
+  <g fill="#d3dded" font-size="25">
+    <text x="46" y="138" text-anchor="start">0 s</text>
+    <text x="222" y="138">5 s</text>
+    <text x="596" y="138">15 s</text>
+    <text x="782" y="138">20 s</text>
+    <text x="1154" y="138" text-anchor="end">30 s</text>
+  </g>
+</svg>
