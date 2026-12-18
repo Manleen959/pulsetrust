@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title description">
+<title id="title">PulseTrust | Browser-based pulse monitor</title>
+<desc id="description">Open PulseTrust. The signal on the right comes from the built-in 72 BPM simulation.</desc>
+<defs>
+  <linearGradient id="back" x2="1" y2=".45">
+    <stop stop-color="#0a1225"/><stop offset=".6" stop-color="#15213e"/><stop offset="1" stop-color="#11182d"/>
+  </linearGradient>
+  <radialGradient id="rose"><stop stop-color="#e63166" stop-opacity=".32"/><stop offset="1" stop-color="#e63166" stop-opacity="0"/></radialGradient>
+  <radialGradient id="blue"><stop stop-color="#4b76fa" stop-opacity=".24"/><stop offset="1" stop-color="#4b76fa" stop-opacity="0"/></radialGradient>
+  <linearGradient id="brand" x2=".4" y2="1"><stop stop-color="#ff777c"/><stop offset="1" stop-color="#f72852"/></linearGradient>
+  <linearGradient id="line"><stop stop-color="#ff405f"/><stop offset=".62" stop-color="#ff8091"/><stop offset="1" stop-color="#ffb48b"/></linearGradient>
+  <linearGradient id="area" x2="0" y2="1"><stop stop-color="#ff536e" stop-opacity=".38"/><stop offset="1" stop-color="#ff6985" stop-opacity="0"/></linearGradient>
+  <pattern id="dots" width="18" height="18" patternUnits="userSpaceOnUse"><circle cx="5" cy="5" r="1.35" fill="#b4c3ed" opacity=".25"/></pattern>
+  <clipPath id="edges"><rect width="1200" height="320" rx="26"/></clipPath>
+  <path id="wave" d="M633.0 182.1L637.0 188.3L641.0 193.5L645.0 198.3L649.0 203.3L653.0 208.4L657.0 212.2L660.9 212.9L664.9 208.3L668.9 197.2L672.9 180.2L676.9 159.3L680.9 137.8L684.9 119.0L688.9 105.3L692.9 98.0L696.9 97.0L700.9 101.4L704.9 109.7L708.8 120.6L712.8 132.9L716.8 145.6L720.8 158.0L724.8 169.0L728.8 178.1L732.8 185.3L736.8 191.2L740.8 196.7L744.8 202.2L748.8 207.7L752.8 211.9L756.8 213.0L760.7 209.0L764.7 198.6L768.7 182.1L772.7 161.2L776.7 139.2L780.7 119.9L784.7 106.0L788.7 99.0L792.7 98.4L796.7 102.9L800.7 110.8L804.7 120.9L808.6 132.4L812.6 144.5L816.6 156.6L820.6 168.0L824.6 177.8L828.6 185.6L832.6 191.6L836.6 196.5L840.6 201.0L844.6 205.3L848.6 209.2L852.6 211.5L856.6 210.3L860.5 203.9L864.5 191.4L868.5 173.6L872.5 152.9L876.5 132.5L880.5 115.5L884.5 104.1L888.5 98.8L892.5 99.1L896.5 103.8L900.5 111.7L904.5 121.4L908.4 132.1L912.4 143.2L916.4 154.2L920.4 164.7L924.4 173.9L928.4 181.5L932.4 187.5L936.4 192.3L940.4 196.5L944.4 200.8L948.4 205.3L952.4 209.3L956.4 211.6L960.3 210.2L964.3 203.4L968.3 190.6L972.3 172.5L976.3 151.8L980.3 131.5L984.3 114.8L988.3 103.4L992.3 98.0L996.3 98.1L1000.3 102.6L1004.3 110.3L1008.2 119.9L1012.2 130.9L1016.2 142.6L1020.2 154.4L1024.2 165.5L1028.2 175.1L1032.2 182.8L1036.2 188.8L1040.2 193.8L1044.2 198.8L1048.2 204.2L1052.2 209.8L1056.2 213.8L1060.1 214.0L1064.1 208.3L1068.1 196.1L1072.1 178.3L1076.1 157.5L1080.1 136.8L1084.1 119.0L1088.1 106.3L1092.1 99.6L1096.1 98.8L1100.1 102.8L1104.1 110.5L1108.0 120.6L1112.0 132.2L1116.0 144.6L1120.0 156.9L1124.0 168.2L1128.0 177.8L1132.0 185.5"/>
+</defs>
+<g clip-path="url(#edges)" font-family="Arial, Helvetica, sans-serif">
+  <rect width="1200" height="320" fill="url(#back)"/>
+  <ellipse cx="1140" cy="300" rx="540" ry="365" fill="url(#rose)"/>
+  <ellipse cx="595" cy="0" rx="510" ry="300" fill="url(#blue)"/>
+  <g transform="translate(60 57) scale(2.02)" fill="none"><path fill="url(#brand)" d="M20 36C15 31 1 23 1 12.9 1 2.7 13 -1.3 20 7.2 27 -1.3 39 2.7 39 13 39 23 25 31 20 36Z"/><path d="M3 18h9l3-6 5 13 4-10 2 3h11" stroke="white" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <text x="161" y="121" font-size="78" font-weight="bold" letter-spacing="-3.6" fill="#ffffff">PulseTrust</text>
+  <text x="63" y="176" font-size="30" fill="#d2ddf4">Camera pulse monitor</text>
+  <g transform="translate(63 211)">
+    <rect width="249" height="58" rx="29" fill="#ff5774"/>
+    <text x="26" y="38" font-size="23" font-weight="bold" fill="#0b1121">Open live app</text>
+    <path d="M205 37l16-16m-16 0h16v16" stroke="#0b1121" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+  </g>
+  <text x="345" y="248" fill="#b2c4e6" font-size="23" font-weight="bold">v1.3</text>
+  <rect x="609" y="76" width="548" height="162" fill="url(#dots)"/>
+  <line x1="629" x2="1137" y1="157" y2="157" stroke="#aec1f9" stroke-dasharray="4 6" opacity=".36"/>
+  <path d="M633.0 182.1L637.0 188.3L641.0 193.5L645.0 198.3L649.0 203.3L653.0 208.4L657.0 212.2L660.9 212.9L664.9 208.3L668.9 197.2L672.9 180.2L676.9 159.3L680.9 137.8L684.9 119.0L688.9 105.3L692.9 98.0L696.9 97.0L700.9 101.4L704.9 109.7L708.8 120.6L712.8 132.9L716.8 145.6L720.8 158.0L724.8 169.0L728.8 178.1L732.8 185.3L736.8 191.2L740.8 196.7L744.8 202.2L748.8 207.7L752.8 211.9L756.8 213.0L760.7 209.0L764.7 198.6L768.7 182.1L772.7 161.2L776.7 139.2L780.7 119.9L784.7 106.0L788.7 99.0L792.7 98.4L796.7 102.9L800.7 110.8L804.7 120.9L808.6 132.4L812.6 144.5L816.6 156.6L820.6 168.0L824.6 177.8L828.6 185.6L832.6 191.6L836.6 196.5L840.6 201.0L844.6 205.3L848.6 209.2L852.6 211.5L856.6 210.3L860.5 203.9L864.5 191.4L868.5 173.6L872.5 152.9L876.5 132.5L880.5 115.5L884.5 104.1L888.5 98.8L892.5 99.1L896.5 103.8L900.5 111.7L904.5 121.4L908.4 132.1L912.4 143.2L916.4 154.2L920.4 164.7L924.4 173.9L928.4 181.5L932.4 187.5L936.4 192.3L940.4 196.5L944.4 200.8L948.4 205.3L952.4 209.3L956.4 211.6L960.3 210.2L964.3 203.4L968.3 190.6L972.3 172.5L976.3 151.8L980.3 131.5L984.3 114.8L988.3 103.4L992.3 98.0L996.3 98.1L1000.3 102.6L1004.3 110.3L1008.2 119.9L1012.2 130.9L1016.2 142.6L1020.2 154.4L1024.2 165.5L1028.2 175.1L1032.2 182.8L1036.2 188.8L1040.2 193.8L1044.2 198.8L1048.2 204.2L1052.2 209.8L1056.2 213.8L1060.1 214.0L1064.1 208.3L1068.1 196.1L1072.1 178.3L1076.1 157.5L1080.1 136.8L1084.1 119.0L1088.1 106.3L1092.1 99.6L1096.1 98.8L1100.1 102.8L1104.1 110.5L1108.0 120.6L1112.0 132.2L1116.0 144.6L1120.0 156.9L1124.0 168.2L1128.0 177.8L1132.0 185.5L1132 232H633Z" fill="url(#area)"/>
+  <g stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="url(#line)">
+    <use href="#wave" stroke-width="19" opacity=".06"/>
+    <use href="#wave" stroke-width="10" opacity=".13"/>
+    <use href="#wave" stroke-width="5"/>
+  </g>
+  <circle cx="1132" cy="185.5" r="14" fill="#ff9d8c" opacity=".21"/>
+  <circle cx="1132" cy="185.5" r="6.5" fill="#ffbd92"/>
+  <circle cx="638" cy="53" r="6.5" fill="#6ee7cd"/>
+  <text x="657" y="60" font-weight="bold" font-size="20" letter-spacing="2.5" fill="#80f0d6">SIMULATED SIGNAL</text>
+  <text x="1135" y="61" text-anchor="end" font-weight="bold" font-size="26" fill="#fff">72 BPM</text>
+  <line x1="632" x2="1132" y1="252" y2="252" stroke="#d5d9fc" opacity=".18"/>
+  <text x="632" y="284" font-size="21" fill="#c4d3ef">Fingertip</text>
+  <circle cx="743" cy="277" r="3.3" fill="#f68193"/>
+  <text x="759" y="284" font-size="21" fill="#c4d3ef">Face</text>
+  <path d="M944 265l10 4v8q0 8-10 12-10-4-10-12v-8zM940 276l3 3 6-6" stroke="#6ee7cd" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+  <text x="967" y="284" fill="#c4d3ef" font-size="21">Runs on device</text>
+</g>
+</svg>
